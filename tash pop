@@ -1,0 +1,41 @@
+[1mdiff --git a/src/App.jsx b/src/App.jsx[m
+[1mindex 0dec1c9..c882597 100644[m
+[1m--- a/src/App.jsx[m
+[1m+++ b/src/App.jsx[m
+[36m@@ -1,18 +1,21 @@[m
+[32m+[m
+ import { useEffect, useRef, useState } from "react";[m
+ import { reduced, useReveal } from "./hooks";[m
+ import Preloader from "./components/Preloader";[m
+ import Header from "./components/Header";[m
+ import Hero from "./components/Hero";[m
+[32m+[m[32mimport About from "./components/About";[m
+ import Partner from "./components/Partner";[m
+ import Marquee from "./components/Marquee";[m
+ import Services from "./components/Services";[m
+[32m+[m[32mimport Events from "./components/Events";[m
+ import Learn from "./components/Learn";[m
+ import Projects from "./components/Projects";[m
+ import Proof from "./components/Proof";[m
+ import Contact from "./components/Contact";[m
+ import Footer from "./components/Footer";[m
+ [m
+[31m-const SECTIONS = ["top", "about", "services", "learn", "events", "contact"];[m
+[32m+[m[32mconst SECTIONS = ["top", "about", "services", "learn", "projects", "events", "contact"];[m
+ [m
+ export default function App() {[m
+   const [theme, setTheme] = useState(() => (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"));[m
+[36m@@ -61,11 +64,13 @@[m [mexport default function App() {[m
+       <Header active={active} theme={theme} onTheme={() => setTheme(theme === "dark" ? "light" : "dark")} />[m
+       <main id="top">[m
+         <Hero />[m
+[32m+[m[32m        <About />[m
+         <Partner />[m
+         <Marquee />[m
+         <Services />[m
+         <Learn />[m
+         <Projects />[m
+[32m+[m[32m        <Events />[m
+         <Proof />[m
+         <Contact />[m
+       </main>[m
