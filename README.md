@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ajark IT Solutions – React website
 
 React 19 + Vite. Front-end only (no backend).
@@ -42,3 +43,6 @@ Replace photos in `public/images/` keeping the same file names.
 - The contact form validates in the browser, then opens WhatsApp (+91 90303 20411) with the message filled in. It does not send email or store data.
 - Hero dashboard numbers are sample data.
 - Footer Privacy / Terms / Refund links are placeholders (`#`).
+=======
+# AjarkWeb
+>>>>>>> origin/main
