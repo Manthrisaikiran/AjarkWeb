@@ -3,6 +3,7 @@ import { reduced, useReveal } from "./hooks";
 import Preloader from "./components/Preloader";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import About from "./components/About";
 import Partner from "./components/Partner";
 import Marquee from "./components/Marquee";
 import Services from "./components/Services";
@@ -61,6 +62,7 @@ export default function App() {
       <Header active={active} theme={theme} onTheme={() => setTheme(theme === "dark" ? "light" : "dark")} />
       <main id="top">
         <Hero />
+        <About />
         <Partner />
         <Marquee />
         <Services />
