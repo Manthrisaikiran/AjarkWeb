@@ -1,3 +1,4 @@
+
 import { useEffect, useRef, useState } from "react";
 import { reduced, useReveal } from "./hooks";
 import Preloader from "./components/Preloader";
@@ -7,13 +8,14 @@ import About from "./components/About";
 import Partner from "./components/Partner";
 import Marquee from "./components/Marquee";
 import Services from "./components/Services";
+import Events from "./components/Events";
 import Learn from "./components/Learn";
 import Projects from "./components/Projects";
 import Proof from "./components/Proof";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
-const SECTIONS = ["top", "about", "services", "learn", "events", "contact"];
+const SECTIONS = ["top", "about", "services", "learn", "projects", "events", "contact"];
 
 export default function App() {
   const [theme, setTheme] = useState(() => (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"));
@@ -68,6 +70,7 @@ export default function App() {
         <Services />
         <Learn />
         <Projects />
+        <Events />
         <Proof />
         <Contact />
       </main>
